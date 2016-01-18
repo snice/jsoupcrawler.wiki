@@ -1,0 +1,2 @@
+Welcome to the jsoupcrawler wiki!
+Jsoupcrawler 是基于jsoup的配置化html解析方式，通过配置指定的网站和指定的读取tag，即可自动将结果放到map集合上，通过监听获取map集合就可以做自己想做的事情了，比如保存到数据库，写到磁盘等。
